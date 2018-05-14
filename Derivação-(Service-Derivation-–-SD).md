@@ -2,7 +2,7 @@ O objetivo principal da fase Derivação é realizar a derivação dos serviços
 
 ![figura8](https://github.com/earlbittencourt/Mestrado/blob/master/Cap3/figura8.png)
 
-A primeira tarefa desta fase, “Executar a transformação DA2DC.qvt”, consiste na execução da regra de transformação DA2DC.qvt. Essa tarefa possui três artefatos de entrada: o XMI do Diagrama de Atividades, a regra de transformação DA2DC.qvt e o metamodelo da UML. O resultado desta tarefa é o XMI do diagrama de classes com semântica do SOA.
+A primeira tarefa desta fase, “Executar a transformação DA2DC.qvt”, consiste na execução da regra de transformação [DA2DC.qvt](https://github.com/earlbittencourt/Processo-DERIVA/blob/master/Mestrado/transforms/DA_2_DC_Transformation.qvto). Essa tarefa possui três artefatos de entrada: o XMI do Diagrama de Atividades, a regra de transformação DA2DC.qvt e o metamodelo da UML. O resultado desta tarefa é o XMI do diagrama de classes com semântica do SOA.
 
 O Diagrama de Classes gerado retrata a camada de serviços e encontra-se no limiar entre o modelo independente de plataforma e o modelo dependente. A figura abaixo mostra um exemplo de um Diagrama de Atividades e do Diagrama de Classes gerado após a execução da transformação DA2DC.qvt.
 
