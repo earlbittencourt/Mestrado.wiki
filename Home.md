@@ -15,7 +15,7 @@ Neste processo são considerados três níveis de abstração: a camada de negó
 A passagem de um nível de abstração para o outro é apoiada por duas transformações: (i) BPMN2DA.qvt (BPMN to Activity Diagram) que transforma modelo de processo de negócio em um Diagrama de Atividades, e (ii) DA2DC.qvt (Activity Diagram to Class Diagram) que transforma o diagrama de atividades em um diagrama de classe com a semântica de SOA. Ambas as regras estão definidas no processo DERIVA.
  
 As transformações do nosso processo são baseadas em heurística que serviram de base para a codificação dos mapeamentos que compõem as regras BPMN2DA e DA2DC. Uma heurística pode ser entendida como um conjunto de regras e/ou padrões de comportamentos observáveis usados para identificar relações entre elementos de metamodelos diferentes. Uma ou mais heurísticas podem ser usadas para descrever uma regra de mapeamento. Uma regra de mapeamento pode ser entendida como a descrição do mapeamento entre os elementos de metamodelos diferentes. Essas regras são usadas para a codificação das regras de transformação M2M.
- 
+
 Para realizar as transformações da fase BL2SL para a fase SD foram estabelecidos dois grupos de heurísticas: o primeiro para identificação de atividades a partir de um processo de negócio em BPMN, e o segundo para identificação de serviços candidatos a partir do diagrama de atividades da UML.
  
 A cadeia de transformação semi-automatiza o processo DERIVA através de um conjunto de três transformações que geram modelos com diferentes níveis de abstração, desde o modelo de sistema até a geração do código fonte.
