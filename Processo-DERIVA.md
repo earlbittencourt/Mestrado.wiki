@@ -9,8 +9,8 @@ O ciclo de vida do processo DERIVA compreende cinco fases, descritas a seguir:
 5. Projeto (Project Generation – PG), etapa em que a geração de um projeto em JAVA ocorre a partir do modelo SOA transformado. 
 
 Neste processo são considerados três níveis de abstração: a camada de negócio, o modelo arquitetural e a implementação. A camada de negocio compreende a fase BL2SL, o modelo arquitetural compreende as fases SRM, SD e SOAMI e a implementação compreende a fase PG. 
- 
 
+ ![Figura 1](https://github.com/earlbittencourt/Mestrado/blob/master/Cap3/figura1.png)
  
 A passagem de um nível de abstração para o outro é apoiada por duas transformações: (i) BPMN2DA.qvt (BPMN to Activity Diagram) que transforma modelo de processo de negócio em um Diagrama de Atividades, e (ii) DA2DC.qvt (Activity Diagram to Class Diagram) que transforma o diagrama de atividades em um diagrama de classe com a semântica de SOA. Ambas as regras estão definidas no processo DERIVA.
 
